@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Personal Portfolio Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <div class="container">
+
+    <header id="home">
+    <h1>Muhammad Athar Kamal</h1>
+    <p>Aspiring Web Developer | BS Computer Science Student</p>
+
+    <img src="athar.jpeg" alt="Profile Image">
+</header>
+
+<nav class="navbar" class="profile-img">
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+        <section id="about">
+    <h2>About Me</h2>
+    <p>
+        
+
+My name is <strong>Muhammad Athar Kamal</strong>, and I am a dedicated BS Computer Science student at the University of Peshawar. I completed my Matric and Intermediate education from Fazaia Inter College, where I developed a strong interest in technology and problem-solving. I enjoy learning new programming concepts and building practical projects that improve my technical skills.
+
+I have experience working with HTML, CSS, JavaScript, and C++, and I have developed projects such as a Weather App, Quiz App, and To-Do List App. Besides programming, I enjoy exploring new technologies, improving my communication skills, and working on creative solutions to real-world problems.
+
+My career goal is to become a skilled full-stack web developer and contribute to innovative software projects that make a positive impact. I believe that continuous learning and hands-on practice are the keys to success in the technology field. I joined this bootcamp to strengthen my web development skills, gain practical experience, learn from experienced mentors, and collaborate with other learners. I am confident that this opportunity will help me grow professionally and prepare me for a successful career in software development.
+
+    </p>
+</section>
+
+<section id="skills">
+    <h2>Skills</h2>
+
+    <ul>
+        <li>HTML</li>
+  <li>CSS</li>
+  <li>JavaScript</li>
+  <li>C++</li>
+  <li>Problem Solving</li>
+  <li>Communication</li>
+  <li>Teamwork</li>
+  <li>Time Management</li>
+    </ul>
+</section>
+     
+<section id="education">
+    <h2>Education</h2>
+<table class="table">
+  <tr>
+    <th>Degree</th>
+    <th>Institute</th>
+    <th>Session</th>
+    <th>CGPA/Percentage</th>
+  </tr>
+  <tr>
+    <td>Matric (SSC)</td>
+    <td>Fazaia Inter College</td>
+    <td>2020–2022</td>
+    <td>84%</td>
+  </tr>
+  <tr>
+    <td>Intermediate (HSSC)</td>
+    <td>Fazaia Inter College</td>
+    <td>2022–2024</td>
+    <td>70%</td>
+  </tr>
+  <tr>
+    <td>BS Computer Science</td>
+    <td>University of Peshawar</td>
+    <td>2024–2028</td>
+    <td>2.69/4.00</td>
+  </tr>
+</table>
+    
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+
+    <table class="table">
+  <tr>
+    <th>Project Name</th>
+    <th>Description</th>
+    <th>Technologies Used</th>
+    <th>GitHub Link</th>
+  </tr>
+
+  <tr>
+    <td>Weather App</td>
+    <td>A web application that displays real-time weather information for any city using a weather API.</td>
+    <td>HTML, CSS, JavaScript, Weather API</td>
+    <td><a href="https://github.com/ATHAR-KAMAL/Weather-App">GitHub</a></td>
+  </tr>
+  <tr>
+    <td>Quiz App</td>
+    <td>An interactive quiz application with multiple-choice questions, score tracking, and instant feedback.</td>
+    <td>HTML, CSS, JavaScript</td>
+    <td><a href="https://github.com/ATHAR-KAMAL/Quiz-App">GitHub</a></td>
+  </tr>
+  <tr>
+    <td>To-Do List App</td>
+    <td>A task management application that allows users to add, edit, delete, and mark tasks as completed.</td>
+    <td>HTML, CSS, JavaScript, Local Storage</td>
+    <td><a href="https://github.com/ATHAR-KAMAL/Simple-To-Do-App">GitHub</a></td>
+  </tr>
+</table>
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+
+     <form class="contact-form">
+
+        <label for="fullname">Full Name:</label><br>
+        <input type="text" id="fullname" name="fullname"><br><br>
+
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email"><br><br>
+
+        <label for="phone">Phone:</label><br>
+        <input type="tel" id="phone" name="phone"><br><br>
+
+        <label for="subject">Subject:</label><br>
+        <input type="text" id="subject" name="subject"><br><br>
+
+        <label for="message">Message:</label><br>
+        <textarea id="message" name="message" rows="5" cols="30"></textarea><br><br>
+
+
+
+
+        <label>Gender:</label><br>
+       <div class="option-group">
+
+<label>
+    <input type="radio" name="gender">
+    Male
+</label>
+
+<label>
+    <input type="radio" name="gender">
+    Female
+</label>
+
+<label>
+    <input type="radio" name="gender">
+    Other
+</label>
+
+</div>
+
+
+
+
+        <label>Skills:</label><br>
+       <div class="option-group">
+
+<label>
+    <input type="checkbox">
+    HTML
+</label>
+
+<label>
+    <input type="checkbox">
+    CSS
+</label>
+
+<label>
+    <input type="checkbox">
+    JavaScript
+</label>
+
+<label>
+    <input type="checkbox">
+    C++
+</label>
+
+</div>
+
+
+
+
+
+        <label for="country">Country:</label><br>
+        <select id="country" name="country">
+            <option>Pakistan</option>
+            <option>India</option>
+            <option>USA</option>
+            <option>United Kingdom</option>
+            <option>Canada</option>
+        </select><br><br>
+
+        <input type="submit" value="Submit" class="btn">
+        <input type="reset" value="Reset" class="btn">
+
+    </form>
+</section>
+
+<footer>
+    <p>&copy; 2026 Muhammad Athar Kamal. All Rights Reserved.</p>
+
+    <p>Email:
+        <a href="mailto:matharkamal2005@gmail.com">
+            matharkamal2005@gmail.com
+        </a>
+    </p>
+
+    <p>
+        <a href="https://www.linkedin.com/in/muhammad-athar-kamal-691718382/">
+            LinkedIn Profile
+        </a>
+    </p>
+
+    <p>
+        <a href="https://github.com/ATHAR-KAMAL">
+            GitHub Profile
+        </a>
+    </p>
+</footer>
+</div>
